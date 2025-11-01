@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# Neovim - exclude cache/state, keep lazy-lock.json
+config/nvim/.neoconf.json
+config/nvim/lazy-lock.json.bak
+
+# Local customizations
+*.local
+local/

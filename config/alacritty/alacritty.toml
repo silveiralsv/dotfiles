@@ -1,0 +1,85 @@
+# Alacritty Configuration
+# Oscura Midnight theme - unapologetically dark and minimal
+
+[window]
+# Window padding
+padding.x = 10
+padding.y = 10
+
+# Window opacity (1.0 = fully opaque)
+opacity = 0.95
+
+# Window decorations
+decorations = "full"
+
+# Startup mode
+startup_mode = "Windowed"
+
+[font]
+# Font configuration
+normal.family = "JetBrainsMono Nerd Font"
+normal.style = "Regular"
+
+bold.family = "JetBrainsMono Nerd Font"
+bold.style = "Bold"
+
+italic.family = "JetBrainsMono Nerd Font"
+italic.style = "Italic"
+
+bold_italic.family = "JetBrainsMono Nerd Font"
+bold_italic.style = "Bold Italic"
+
+# Font size
+size = 14.0
+
+[cursor]
+# Cursor style
+style.shape = "Block"
+style.blinking = "On"
+
+[scrolling]
+# Scrollback buffer
+history = 10000
+
+# Oscura Midnight color scheme
+[colors.primary]
+background = "#0B0B0F"
+foreground = "#E6E6E6"
+
+[colors.normal]
+black = "#161616"
+red = "#D84F68"
+green = "#54C0A3"
+yellow = "#E6E7A3"
+blue = "#479FFA"
+magenta = "#9592A4"
+cyan = "#54C0A3"
+white = "#E6E6E6"
+
+[colors.bright]
+black = "#46474F"
+red = "#FF5C5C"
+green = "#4EBE96"
+yellow = "#F9B98C"
+blue = "#479FFA"
+magenta = "#9592A4"
+cyan = "#54C0A3"
+white = "#FFFFFF"
+
+# Selection colors
+[colors.selection]
+text = "CellForeground"
+background = "#232323"
+
+# Cursor colors
+[colors.cursor]
+text = "#0B0B0F"
+cursor = "#FFCC00"
+
+[bell]
+# Visual bell
+animation = "EaseOutExpo"
+duration = 0
+
+[env]
+TERM = "xterm-256color"
